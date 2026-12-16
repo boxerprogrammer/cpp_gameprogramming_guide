@@ -152,8 +152,8 @@ void GameScene::NormalUpdate(Input& input)
 	for (auto& shot : shots_) {
 		if (shot->IsDead())continue;
 		if (stage_->IsHitTerrain(shot)) {
-			//shot->OnHit(std::shared_ptr<Actor>());
-			shot->OnHit();
+			shot->OnHit(std::shared_ptr<Actor>());
+			//shot->OnHit();
 		}
 	}
 	

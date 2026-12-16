@@ -4,5 +4,6 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="1/SideScrollShmup1.vcxproj" Id="6d56a418-aa99-447f-87ff-1b4f16c0999b" />
-  <Project Path="2/SideScrollShmup2.vcxproj" />
+  <Project Path="2/SideScrollShmup2.vcxproj" Id="aeac9d27-336b-4d61-b4b4-4c3b6f2fbb6e" />
+  <Project Path="3/SideScrollShmup3.vcxproj" />
 </Solution>
